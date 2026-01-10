@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { View, Button, Heading, Table, TableHead, TableRow, TableCell, TableBody, Text } from "@aws-amplify/ui-react";
 import { FlightLeg, Airport } from "./types";
 
